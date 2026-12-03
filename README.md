@@ -16,7 +16,7 @@
 | [**US Stock & Options Tax Tracker**](https://github.com/ThisGameZR/us-stock-tax-tracker) | A local-first Docker Compose stack: OCR of broker screenshots, FIFO gains, and Thai remittance matching, with PostgreSQL backups |
 | [**Harngun**](https://github.com/ThisGameZR/HarnGun) | A zero-cost bill-splitting app: Supabase RLS + security-definer RPCs, in-browser OCR, PromptPay QR |
 | [**Robolingo**](https://github.com/ThisGameZR/robolingo) | A LINE Official Account operator inbox: Next.js, Drizzle, CI on GitHub Actions |
-| [**Portfolio**](https://github.com/ThisGameZR/thisgamezr-website) | My portfolio site, with architecture diagrams of my client and personal work |
+| [**Portfolio**](https://thisgamezr-website.vercel.app) | My portfolio site, with architecture diagrams of my client and personal work |
 
 ### Stack
 
