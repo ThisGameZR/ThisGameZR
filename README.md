@@ -1,32 +1,38 @@
-## Hi, I'm Sahatham 👋
+## Sahatham Promthongpan
 
-**Platform & Cloud Engineer** in Thailand. I design, ship and run production platforms: Kubernetes, Go, GitOps and observability.
+Platform & Cloud Engineer in Thailand. I design, ship and run production systems on Kubernetes, with Go, GitOps and proper monitoring.
 
-- 🏗️ Solution Architect at **Notus IT Solution**, building systems for Thai energy, finance and industrial clients (PTT, EGAT, SCG and others)
-- 🔁 Designed a high-availability streaming platform: leader-elected gateways, a 3-node Kafka cluster, and PostgreSQL failover on Patroni + etcd
-- ☸️ Run my own production SaaS on self-managed **K3s** with Terraform, GitHub Actions, Vault and Prometheus/Grafana
-- 📜 Working toward **CKA** (Dec 2026) and **CKS** (Feb 2027)
-- 🌐 Portfolio and resume: **[thisgamezr-website.vercel.app](https://thisgamezr-website.vercel.app)**
+By day I'm a Solution Architect at Notus IT Solution, building systems for Thai energy, finance and industrial clients. My latest design is a high-availability streaming platform for PTT: leader-elected gateways, a 3-node Kafka cluster, and PostgreSQL failover on Patroni and etcd. I'm sitting the CKA in December 2026 and the CKS in February 2027.
 
-### Featured projects
+Portfolio and resume: [thisgamezr-website.vercel.app](https://thisgamezr-website.vercel.app)
 
-| Project | What it shows |
+### NostalgiaGuesser
+
+[![NostalgiaGuesser reveal screen](https://raw.githubusercontent.com/ThisGameZR/nostalgia-guesser/main/docs/screenshots/desktop-reveal.png)](https://github.com/ThisGameZR/nostalgia-guesser)
+
+A guess-the-year photo game that runs on a K3s cluster I built and operate myself. Under the hood:
+- Terraform for the server, firewall and DNS
+- Kustomize overlays, with an Argo CD Application as the GitOps option
+- cert-manager TLS, default-deny NetworkPolicies and hardened pods
+- secrets from Vault through External Secrets
+- SLO burn-rate alerts with runbooks
+- CI that runs kubeconform, Trivy, govulncheck and cosign signing
+
+[Repo](https://github.com/ThisGameZR/nostalgia-guesser) · [Architecture and decisions](https://github.com/ThisGameZR/nostalgia-guesser/blob/main/docs/architecture.md)
+
+### Other projects
+
+| Project | What it is |
 | --- | --- |
-| [**NostalgiaGuesser**](https://github.com/ThisGameZR/nostalgia-guesser) | A photo-dating game on my own Kubernetes platform: Go API, Next.js, K3s, Terraform, Vault + External Secrets, Prometheus/Grafana, and GitHub Actions to GHCR |
-| [**US Stock & Options Tax Tracker**](https://github.com/ThisGameZR/us-stock-tax-tracker) | A local-first Docker Compose stack: OCR of broker screenshots, FIFO gains, and Thai remittance matching, with PostgreSQL backups |
-| [**Harngun**](https://github.com/ThisGameZR/HarnGun) | A zero-cost bill-splitting app: Supabase RLS + security-definer RPCs, in-browser OCR, PromptPay QR |
-| [**Robolingo**](https://github.com/ThisGameZR/robolingo) | A LINE Official Account operator inbox: Next.js, Drizzle, CI on GitHub Actions |
-| [**Portfolio**](https://thisgamezr-website.vercel.app) | My portfolio site, with architecture diagrams of my client and personal work |
+| [US Stock & Options Tax Tracker](https://github.com/ThisGameZR/us-stock-tax-tracker) | A Docker Compose tool for Thai tax residents. It OCRs broker screenshots, works out FIFO gains, and matches them to money brought into Thailand. Runs entirely on your own machine, with daily PostgreSQL backups. |
+| [Harngun](https://github.com/ThisGameZR/HarnGun) | A bill splitter for Thai group dinners: receipt OCR in the browser, a PromptPay QR for each person's share, and Supabase RLS behind short links. Runs on free tiers. |
+| [Robolingo](https://github.com/ThisGameZR/robolingo) | An operator inbox for a LINE Official Account, built with Next.js and Drizzle. |
 
-### Stack
+### Tools I use most
 
-**Platform:** Kubernetes (K3s) · Helm · ArgoCD · Terraform · Docker · Vault · Linux · AWS · Azure · GCP<br>
-**Observability:** Prometheus · Grafana · Loki · OpenTelemetry<br>
-**Languages:** Go · Java / Spring Boot · TypeScript (NestJS, Next.js) · Python (FastAPI)<br>
-**Data:** PostgreSQL (Patroni) · etcd · Kafka · RabbitMQ · Redis · Oracle
+**Platform:** Kubernetes (K3s), Helm, Argo CD, Kustomize, Terraform, Docker, Vault, Linux, AWS, Azure, GCP<br>
+**Observability:** Prometheus, Grafana, Loki, OpenTelemetry<br>
+**Languages:** Go, Java / Spring Boot, TypeScript (NestJS, Next.js), Python (FastAPI)<br>
+**Data:** PostgreSQL (Patroni), etcd, Kafka, RabbitMQ, Redis, Oracle
 
-<p>
-  <img src="https://skillicons.dev/icons?i=kubernetes,go,terraform,docker,prometheus,grafana,githubactions,linux,postgres,kafka,redis,java,spring,ts,nextjs,python,aws,azure,gcp&perline=10" alt="Tech stack" />
-</p>
-
-📫 [sahatham.pr@gmail.com](mailto:sahatham.pr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sahatham-promthongpan-784381274/)
+[sahatham.pr@gmail.com](mailto:sahatham.pr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sahatham-promthongpan-784381274/)
